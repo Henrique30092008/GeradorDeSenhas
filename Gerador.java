@@ -14,8 +14,8 @@ public class Gerador {
         
         for(int i = 0; i < numgerado; i++) {
             int processo = (int) (Math.random() * caracter.length());
-            char pegarNum = caracter.charAt(processo);
-            geradosenha = pegarNum + geradosenha;
+            char pegarnum = caracter.charAt(processo);
+            geradosenha = pegarnum + geradosenha;
 
         }
         
