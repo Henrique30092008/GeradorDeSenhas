@@ -6,20 +6,20 @@ public class Gerador {
 
         Scanner sc = new Scanner(System.in);
             
-        String Caracter = "1234567890QWERTYUIOPASDFGHJKLZXCVBNMqwertyuiopasdfghjklzxcvbnm";
-        String GeradoSenha = "";
+        String caracter = "1234567890QWERTYUIOPASDFGHJKLZXCVBNMqwertyuiopasdfghjklzxcvbnm";
+        String geradosenha = "";
         
         System.out.println("Digite a quantidade de caracteres que vc quer em sua senha: ");
-        int numGerado = sc.nextInt();
+        int numgerado = sc.nextInt();
         
-        for(int i = 0; i < numGerado; i++) {
-            int processo = (int) (Math.random() * Caracter.length());
-            char PegarNum = Caracter.charAt(processo);
-            GeradoSenha = PegarNum + GeradoSenha;
+        for(int i = 0; i < numgerado; i++) {
+            int processo = (int) (Math.random() * caracter.length());
+            char pegarNum = caracter.charAt(processo);
+            geradosenha = pegarNum + geradosenha;
 
         }
         
-        System.out.println(GeradoSenha);
+        System.out.println(geradosenha);
 
         sc.close();
     }
